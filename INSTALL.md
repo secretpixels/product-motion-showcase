@@ -25,7 +25,7 @@ The skill itself is the same everywhere. Only the folder or file you hand over a
    - For all your projects: `~/.claude/skills/product-motion-showcase/`
    - For one project: `<project>/.claude/skills/product-motion-showcase/`
 3. Start `claude`. Type `/skills` to check that it is listed.
-4. Use it: type `/product-motion-showcase`, or describe the task ("make an interface video of my app").
+4. Use it: type `/product-motion-showcase`, or describe the task ("make a brand video for my app").
 
 Optional: a third-party installer, `npx skills add secretpixels/product-motion-showcase`, can copy the skill for you once the repository is public. Choose Claude Code when it asks for the target. It is not an Anthropic tool.
 
@@ -59,7 +59,7 @@ Uploaded skills are private to your account. On Team and Enterprise plans an own
 
 ## After installing, on any product
 
-1. Start a new conversation and ask for "an interface video of my app".
+1. Start a new conversation and ask for "a brand video for my app".
 2. The assistant should ask one question at a time, starting with whether it is for an app, a website or a brand.
 3. Rendering a video needs code execution and file creation. If your product cannot run code, the assistant delivers the plan, the timing table and the scripts, and tells you what to run yourself. After Effects, if you want it, runs on your own computer.
 

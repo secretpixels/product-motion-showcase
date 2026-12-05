@@ -9,17 +9,15 @@
 
 Replace the brackets with your own material.
 
-**Interface video**
+**Brand video**
 
-- "Make an interface video of my [app or website], around 15 seconds, in the [one-device] frame. Here are my screens, logo, three brand colours and font. Tell me the story back first and build nothing yet."
+- "I want to make a brand video for [brand]. Show me the catalog and let me pick the scenes." (or: "Pick the scenes for me, calm and clean.")
+- "Here are my choices: [paste Copy choices]. Tell me the story back first as a storyboard and build nothing yet."
+- "Make a brand video for [brand], 16:9, around [30] seconds. Start with a statement, reveal the brand, explain it in parts, show it applied and end on the logo."
 - "Animate my static screens subtly. Every move needs a reason, use the 80/80 ease, give a few elements a subtle bounce and turn motion blur on."
-- "Open with a logo animation, then one flow through [screen A, B and C], and loop back to the start. Make frame 0 the best shot, taken from a still moment, and show me three candidates."
-
-**Brand reel**
-
-- "Make a brand reel for [brand], 16:9, around [60] seconds. Start with a statement, reveal the brand, explain it in parts, show it applied and end on the logo."
 - "Use music at [120] BPM, so the length is whole bars. Start with a hook, no fade-in, and end with a stinger as the logo animates, no fade-out."
 - "Keep the first scenes calm with long holds, and let the cuts speed up towards the end."
+- "Make frame 0 the best shot, taken from a still moment, and show me three candidates."
 
 ## Prompts that worked for me
 

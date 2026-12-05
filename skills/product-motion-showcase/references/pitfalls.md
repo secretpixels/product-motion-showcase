@@ -4,6 +4,7 @@ Problems I ran into before, and how to avoid them. Read this before the first re
 
 ## Contents
 - Rendering
+- Overlap and timing
 - 360 renders and sprites
 - Layout
 - Screens and logos
@@ -18,6 +19,10 @@ Problems I ran into before, and how to avoid them. Read this before the first re
 - Motion blur with too few samples leaves ghost copies or a stepped trail at fast moves. Raise the samples.
 - A render on the command line clashes with a running preview on the same port. Render on another port.
 - Paint sprites as background images and decode all sheets before the first frame. A large transformed image per sprite made Chrome skip rows.
+
+## Overlap and timing
+
+The traps of rendering scenes that flow into each other are in `render-pipeline.md`: an opaque scene background that hides the scene before it, a hidden parent whose visible child shows through, a scene that enters instantly because it was unwrapped, text that hangs in view before its turn, and an empty run between two scenes. Always run the gap check and the loop check.
 
 ## 360 renders and sprites
 

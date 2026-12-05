@@ -11,10 +11,11 @@ How I animate text. Treat it as a method, not as exact numbers. The timing follo
 - Two sentences in a row
 - Text and other elements
 - Playful text
+- Text types in the catalog
 
 ## Where text lives
 
-Text never sits next to, above or below a device. If text is needed, it gets its own scene between the screens, and nothing else is in that frame.
+Text never sits next to, above or below a device. If text is needed, it gets its own scene between the screens, and nothing else is in that frame. The one exception is the catalog scenes 7.3 and 7.5, where a short text sits to the left of a centred device.
 
 ## How much text at once
 
@@ -53,3 +54,22 @@ Text and a group of other elements (logos, cards) never start at the same moment
 ## Playful text
 
 For short labels and call-to-action text in a playful scene, use the same pop as the logos: scale up from about 85 percent with opacity and a subtle bounce, with a small stagger. A command that is typed live (in a terminal block) keeps its typing, inside a block that pops in with that same animation. Sentences keep the masked line reveal.
+
+## Text types in the catalog
+
+Group 2 of the catalog has five ways to bring a line in. Pick one per video, two at most, so the text keeps one voice. In my brand videos every title is **2.1 Kinetic**, also the titles inside other scenes (the card ring, the code scene): words fly in from the right every 0.067 s and leave left every 0.033 s with `2300 * q^3` over 0.3 s. There is no fade on the way out.
+
+- **2.1 Kinetic (fast).** Words slide in from the right and brake exponentially into place, a little blurred, then drift and leave left. Measured curve, not 80/80.
+- **2.2 Soft blur.** Words appear one by one from a soft blur, with a very slow push on the whole line.
+- **2.3 Scale in.** Words come in from 145 percent to 100 percent, blurred, and leave a little smaller.
+- **2.4 Masked rise.** My standard: every line has a mask, the words rise into it with a small stagger and leave upwards together. 80/80.
+- **2.5 Beat phrase (fast).** One short phrase per beat, hard cuts, words appear every quarter second, and the background flips between light and the accent colour. Needs music or a clear beat.
+
+
+## Text in a video that flows
+
+- Write all the text out first and read it as one story. Every line builds on the one before and the last line says what to do (a URL, a name).
+- A text scene starts only when the scene before it has left. Use a delay (`dl`) so its first word is not hanging in view while the other scene is still moving out. See `render-pipeline.md`.
+- A second line may start 0.5 s after the first. Set it as a line delay on the title, and hold the whole text a little longer so the second line is still readable.
+- Keep a line short enough to read in about a second and a half. If a line needs more time, cut words, not speed.
+- Do not repeat a claim in two places. When a line is already in a scene (a ring title, for example), the closing line says something else.

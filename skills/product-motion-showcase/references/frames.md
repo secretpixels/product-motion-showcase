@@ -1,6 +1,6 @@
 # Portfolio frames
 
-The frames I use for app and web videos. They are in `assets/frames/`. The red areas are placeholders: replace them with the real screens or screen recordings.
+The frames I use when a device scene (`device-scenes.md`) shows an app or a website. They are in `assets/frames/`. The red areas are placeholders: replace them with the real screens or screen recordings.
 
 All frames: 1600x1200 (4:3), 30 fps, flat background `#3D424D` in my templates, a soft shadow under every device (see Shadow below).
 

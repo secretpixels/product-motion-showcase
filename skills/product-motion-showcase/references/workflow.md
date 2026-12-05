@@ -16,9 +16,9 @@ My storyboard is usually an HTML file with a sketch per scene. Unpack it, look a
 
 ## Inventory the assets
 
-First check the material against the required list in `SKILL.md`: at least 3 brand colours, a logo, typography and a few screens or recordings, plus 2 or 3 brand images for a brand reel. Say what is missing.
+First check the material against the required list in `SKILL.md`: at least 3 brand colours, a logo, typography and screens or recordings for the device scenes, plus 2 or 3 brand images when a scene needs them. Say what is missing.
 
-Note for every screen whether it is a still or a recording. Stills get subtle UI motion (`video-types.md`).
+Note for every screen whether it is a still or a recording. Stills get subtle UI motion (`ui-motion.md`).
 
 Check every screen for native elements and remove them (`frames.md`). For apps: status bar, notch or Dynamic Island, home indicator, navigation bar. For websites: the browser window, tabs, address bar, toolbars and scrollbars.
 
@@ -35,7 +35,7 @@ Prepare what needs preparing:
 
 ## Format, length, tempo
 
-Format and length come from the video type (see `video-types.md`), or from an existing frame of the user. Length is in whole seconds. If the video has music, pick the tempo so the bars fit the length exactly (see `sound-and-music.md`). That way every bar transition lands on a fixed moment and the loop closes without a seam.
+Format and length come from the brand video (see `brand-video.md`), or from an existing frame of the user. Length is in whole seconds. If the video has music, pick the tempo so the bars fit the length exactly (see `sound-and-music.md`). That way every bar transition lands on a fixed moment and the loop closes without a seam.
 
 ## The feedback loop
 
@@ -66,7 +66,7 @@ This applies to the browser-based route (for example Remotion with Chrome). A br
 
 ## Poster frame (thumbnail)
 
-Frame 0 of the exported video is a poster: one still frame that shows up as the thumbnail when the video is shared in WhatsApp, on Dribbble or on LinkedIn. It should be the best shot of the video. In my own videos it often shows the brand screen next to the hero screen. For a promo or a brand reel the poster is a mosaic of panels (see `presentation-scenes.md`), never a block of text with a grid of logos.
+Frame 0 of the exported video is a poster: one still frame that shows up as the thumbnail when the video is shared in WhatsApp, on Dribbble or on LinkedIn. It should be the best shot of the video. In my own videos it often shows the brand screen next to the hero screen. For a promo or a brand video the poster is a mosaic of panels (see `presentation-scenes.md`), never a block of text with a grid of logos.
 
 1. Find still moments: moments where nothing on screen moves. Use the timeline (every velocity is zero) or measure the difference between consecutive frames. A frame in the middle of a movement is blurred by the motion blur and looks unsharp as a thumbnail.
 2. Render the snapshot from a still moment, at full resolution, without motion blur.
@@ -76,6 +76,9 @@ Frame 0 of the exported video is a poster: one still frame that shows up as the 
 6. When the video loops, the poster shows for one frame at every restart. That is fine.
 
 ## Final checks
+
+Run first: the gap check (no empty run of two or more frames), the loop check (frame 0 equals the last frame) and a check of the exact length (frames and audio). See `render-pipeline.md`.
+
 
 - Duration is exact.
 - Loudness is on target, if there is music: about -14 LUFS, true peak at -1 dB or lower.

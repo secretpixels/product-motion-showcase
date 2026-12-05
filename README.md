@@ -6,24 +6,26 @@ Built from my own work as a freelance UI/UX and product motion designer. I use i
 
 By [Secretpixels](https://github.com/secretpixels).
 
-## Two kinds of video
+## One kind of video: a brand video
 
-- **Interface video** (portfolio video): shows an app or website in motion. Around 15 seconds, never more than 30, made to loop perfectly.
-- **Brand reel** (showreel): tells the story of a brand or project as a motion graphic piece. Usually 16:9 and longer.
+A short motion piece for a brand, a product, an app, a website, a service or a person. It is built from scenes, and it is made to loop perfectly.
 
-Formats: 9:16 (Reels), 16:9 (YouTube, brand reel), 1:1 and 4:3.
+- **A catalog of scenes.** One page, `assets/catalog.html`, shows 53 numbered scenes in 11 groups as looping wireframes: openings, text types, a card ring, UI in motion, mosaics, presentation scenes (including a motion wall of live examples), devices, data, brand scenes, zoom-outs and full scenes. You tick the ones you like and copy your choices. Or let the assistant pick for you.
+- **Formats:** 16:9, 9:16, 1:1, 4:3 and 4:5.
+- **A red thread in the text:** the core sentence first, then all the text written out and checked before anything is built.
+- **Three yes-moments:** the story as a storyboard, a draft, and the final render.
 
 ## What it gives your AI assistant
 
-- Questions, asked one at a time, so it starts with the right brief.
+- Questions, asked one at a time, so it starts with the right brief. The first one is: what kind of video do you want to make?
+- The catalog of numbered scenes, with a ratio control, a Solo / In context switch, speed and pause.
+- A render pipeline in which every scene flows into the next, with a planner, a measurement step, a gap check, a loop check and exact length (`references/render-pipeline.md`).
 - Two feels: my subtle one and a fast, kinetic one (kinetic text, quick cuts, assembling a mosaic).
-- A cheap, script-free storyboard in HTML with a ratio control (16:9, 9:16, 1:1, 4:3, 4:5), shown before anything is built.
-- How I bring static screens to life with subtle interface motion.
+- A cheap storyboard in HTML, a tab next to the catalog with the same ratio control, shown before anything is built.
+- How I bring static screens to life with subtle interface motion, and how UI components are driven from a timeline.
 - A shadow that follows the background, with ready-made layers for the frames.
 - Presentation scenes for supplied assets: a component grid, a responsive morph, a wall reveal, a device with a grid around it and a gallery.
-- My three portfolio frames (app with one or two devices, web with one device), with exact sizes.
-- A list of required material: at least 3 brand colours, a logo, typography and a few screens or recordings.
-- How my usual interface video is built: a brand moment, one realistic flow and a seamless loop.
+- A list of required material: at least 3 brand colours, a logo and typography, plus what the chosen scenes need.
 - A poster frame for the thumbnail, taken from a moment where nothing moves.
 - Motion blur on everything that moves, for smoother motion.
 - My timing rules: overlapping action, stagger, my 80/80 ease and a subtle bounce on some elements.
@@ -44,37 +46,44 @@ It is one skill folder in the open Agent Skills format. Install it as a folder i
 
 ## Use it
 
-Ask your AI assistant for an interface video or a brand reel, or share a storyboard and say "make this into a motion video". The skill asks its questions one by one, tells your story back and only builds after you say yes.
+Ask your AI assistant for a brand video, or share a storyboard and say "make this into a motion video". The skill asks its questions one by one, tells your story back and only builds after you say yes.
 
 ## What is inside
 
 ```
 INSTALL.md
+CHANGELOG.md
 skills/product-motion-showcase/
   SKILL.md
   agents/openai.yaml
+  assets/catalog.html
   assets/frames/
-  assets/storyboard-template.html
+  scripts/
+    theme_catalog.py
+    check_gaps.py
+    check_loop.py
+    pipeline/   (render_frames.py, measure.py, sfx.py: reference scripts)
   references/
-    video-types.md
-    interface-flow-video.md
+    catalog.md
+    brand-video.md
+    device-scenes.md
     frames.md
     ui-motion.md
     text-animation.md
     presentation-scenes.md
     fast-style.md
     storyboard.md
-    example-white-label-piece.md
     workflow.md
     timing-and-easing.md
     camera-tokens-and-3d.md
     sound-and-music.md
     build-in-code.md
     pitfalls.md
+    render-pipeline.md
     prompts-and-feedback.md
 ```
 
-It is plain text and three images, with no scripts. `agents/openai.yaml` is optional metadata for ChatGPT and Codex.
+Version 1.5.1. Plain text, images and one self-contained HTML page. `agents/openai.yaml` is optional metadata for ChatGPT and Codex.
 
 ## About me
 

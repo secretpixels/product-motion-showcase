@@ -59,3 +59,7 @@ In the fast style the cover can be the logo with one illustration on the brand c
 ## What does not change
 
 The 80/80 ease as the only curve, with the subtle bounce. Motion blur on everything that moves. Text first and the group after it, never at the same moment. Finished logos, no flicker. Whooshes at or below the music. The music is the clock: the cuts land on a beat.
+
+## Measured curves
+
+The fast scenes (kinetic text 2.1, bento 1.5, card wall 6.3) use curves I measured from reference videos instead of 80/80. A move starts fast and brakes exponentially: the distance left is `D * exp(-t / 0.15)`, in seconds, so the move is 95 percent done after about 0.45 seconds. Words start a little blurred and dim and sharpen as they land. Use these curves only in the fast scenes. Everything else stays on 80/80.

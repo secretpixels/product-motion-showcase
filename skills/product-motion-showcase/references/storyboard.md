@@ -11,11 +11,31 @@ After the questions, I show the story as a storyboard before I build anything. I
 
 ## How to make it
 
-1. Copy `assets/storyboard-template.html` to `storyboard.html` in the project folder. The template holds all the styling and the ratio control (16:9, 9:16, 1:1, 4:3 and 4:5). Do not rewrite it.
-2. Replace `{{TITLE}}` and `{{META}}` (length, tempo, frame rate). Put one card per scene at `<!-- SCENES -->`. Make these as small edits, not by rewriting the file.
-3. Tell the user to open the file in a browser and try the ratio buttons.
+The storyboard lives inside `assets/catalog.html`. That page has two tabs, Catalog and Storyboard, and one shared ratio control. The storyboard tab is filled from a small template that sits inside the file. The scenes are my catalog scenes, dressed in the user's brand, so the storyboard shows what the video will really move like.
+
+1. **Dress the catalog in the brand.** Write a small `brand.json` from the material (name, font, colours, the text for the kinetic, soft blur and scale in scenes, the text for the masked rise, the two device texts). `assets/example-brand.json` is a filled-in example and run `python3 scripts/theme_catalog.py assets/catalog.html brand.json themed.html`. The script only changes colours, font and words, so it costs no tokens to read the page. Keys are listed at the top of the script.
+2. **Fill the storyboard.** Copy `themed.html` to `storyboard.html` and make small text replacements, never a rewrite:
+   - Replace `{{TITLE}}` (twice) and `{{META}}` (length, tempo, frame rate).
+   - Replace `<!-- SCENES -->` with one card per scene (see Card below).
+   - Replace `data-start="catalog"` with `data-start="sb"`, so the page opens on the storyboard.
+   Until the placeholders and `<!-- SCENES -->` are replaced, the Storyboard tab shows an empty state ("No storyboard yet", dashed ghost cards and a "Browse the catalog" button). It switches itself off when the cards are in. Do not remove it from the template.
+   - On every card after the first, add one line that says how the scene before it turns into this one, for example "the grid exits up while the title comes in from below". If you cannot write that line, the scenes do not flow yet (rule 2 and 3).
+3. **Play it.** Two buttons sit in the storyboard tab. *Play with real scenes* plays the catalog scenes after each other on the card times, in the user's brand, with pause and a scrubber. *Play as wireframe* is the cheap grey version of the same rhythm. Scenes that need the user's own material (a delivered logo animation, a screenshot) stay placeholders until the draft.
+4. Send `storyboard.html`. Tell the user to open it, press play, and try the ratio buttons. After feedback, edit the cards and send the file again.
 
 If the environment cannot make files, tell the story in text instead.
+
+## Pictures on the cards
+
+Each card with a catalog number shows a still of the real scene in the user's brand, not a sketch. It picks a moment on its own. When that moment is poor, add `data-still="4.5"` (seconds into the scene) to the card. Cards without a number keep a plain placeholder.
+
+Device scenes (7.3, 7.5) put text beside the device, so keep that text short: two lines of about ten characters.
+
+## Cards that can play
+
+- Write the time as `5.4 to 8.0 s` in the line under the title. Play reads it.
+- Put the catalog number in brackets in the title, for example `Masked rise (2.4)`. A card with two numbers, such as `(4.1, 4.2)`, splits its time between them. A card without a number plays as a placeholder.
+- When the same scene is used twice with different words, add `data-off="3.3"` to the card: it starts that far into the scene, so it shows the next text line.
 
 ## Card
 
@@ -48,8 +68,12 @@ Only when the video has music. One more section after the cards, with the bars a
 
 ## Rules
 
-- Five to nine cards, one per scene. An interface video gets one per screen of the flow. Never more than nine.
+- Five to nine cards, one per scene. Each card names its catalog number (`catalog.md`), for example `2.4 Masked rise`. Never more than nine.
 - Wireframes only. Do not embed assets. Name the assets in the caption.
 - One sentence per caption, and only the words that matter inside a frame.
 - It is a sketch, not the design. The header says so.
-- Follow the rest of the skill in the sketch: a mosaic as the cover for a promo or a brand reel, and text in its own scene, never next to a device.
+- Follow the rest of the skill in the sketch: a mosaic as the cover for a promo or a brand video, and text in its own scene, never next to a device (except 7.3 and 7.5).
+
+## Pace and length
+
+Give each scene on the page about 2.5 seconds and let the next one start before the last has ended. When the user says it feels too thin or too slow, add scenes before you speed anything up: the component groups 4.1 to 4.7 are an easy way to show everything a product offers, one group per scene. Put claims such as "works with every AI agent" or "plugin available" in a text scene of their own (2.2) between the visuals.

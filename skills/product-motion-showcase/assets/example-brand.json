@@ -1,0 +1,67 @@
+{
+ "name": "Componova",
+ "font": "Space Grotesk",
+ "colors": {
+  "ink": "#0b0b0d",
+  "bg": "#f4f4f6"
+ },
+ "texts": [
+  [
+   "40+ UI components.",
+   "40+ motion interactions."
+  ],
+  [
+   "40+ motion",
+   "examples."
+  ],
+  [
+   "Also in Figma.",
+   "Free to copy."
+  ]
+ ],
+ "texts_masked": [
+  [
+   "40+ UI components.",
+   "40+ motion interactions."
+  ],
+  [
+   "40+ motion",
+   "examples."
+  ],
+  [
+   "Also in Figma.",
+   "Free to copy."
+  ]
+ ],
+ "device_texts": {
+  "phone": [
+   "Light & dark",
+   "mode."
+  ],
+  "desktop": [
+   "Copy the",
+   "code."
+  ]
+ },
+ "ring_titles": {},
+ "x_texts": {
+  "logo": [
+   [
+    "Introducing"
+   ],
+   [
+    "Componova."
+   ]
+  ],
+  "ring": [
+   [
+    "Code ready."
+   ],
+   [
+    "Works with every AI agent."
+   ]
+  ],
+  "name": "Componova",
+  "url": "www.componova.design"
+ }
+}

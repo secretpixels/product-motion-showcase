@@ -1,6 +1,6 @@
 # Presentation scenes
 
-For a brand reel, when the user supplies assets (pieces of a UI, images, illustrations, icons), I present them in two kinds of scene: a component grid and a gallery. Use only the assets that are delivered. Never invent assets.
+For a brand video, when the user supplies assets (pieces of a UI, images, illustrations, icons), I present them in two kinds of scene: a component grid and a gallery. Use only the assets that are delivered. Never invent assets.
 
 ## Contents
 - What to ask for
